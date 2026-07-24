@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Noketa brings transactional email, campaigns, automations, and inbound aliases into one beautifully simple platform."
+    />
+    <meta name="theme-color" content="#f4f2ec" />
+    <title>Noketa — Beautiful email, one clean API</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Noketa home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M5 7.5 16 2l11 5.5v17L16 30 5 24.5v-17Z" />
+          <path d="m10 21 12-10M10 11l12 10" />
+        </svg>
+        <span>Noketa</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#platform">Platform</a>
+        <a href="#developers">Developers</a>
+        <a href="#workflow">Workflow</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="login-link" href="https://noketa.io/">Log in</a>
+        <a class="button button-small button-dark" href="#cta">Start building</a>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#platform">Platform</a>
+        <a href="#developers">Developers</a>
+        <a href="#workflow">Workflow</a>
+        <a href="https://noketa.io/">Log in</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span></span> Email infrastructure, thoughtfully made</div>
+          <h1>Beautiful email.<br /><em>One clean API.</em></h1>
+          <p class="hero-lede">
+            Design, send, receive, and automate every customer email from one platform your whole team will actually enjoy using.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#cta">
+              Start building free
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5" /></svg>
+            </a>
+            <a class="text-link" href="https://noketa.io/docs/getting-started">
+              Read the docs <span>↗</span>
+            </a>
+          </div>
+          <p class="hero-note">No card required <span>·</span> 1,000 sends included</p>
+        </div>
+
+        <div class="hero-visual reveal" data-delay="120">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="product-window">
+            <div class="window-bar">
+              <div class="window-brand">
+                <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7.5 16 2l11 5.5v17L16 30 5 24.5v-17Z" /><path d="m10 21 12-10M10 11l12 10" /></svg>
+              </div>
+              <div class="window-title">Spring launch <span>Draft</span></div>
+              <button type="button">Preview</button>
+              <button class="send-button" type="button">Send test <span>↗</span></button>
+            </div>
+            <div class="editor-body">
+              <aside class="editor-sidebar">
+                <div class="side-heading"><span>+</span> Content</div>
+                <div class="block-grid">
+                  <div class="editor-block"><i class="line-icon"></i><small>Text</small></div>
+                  <div class="editor-block"><i class="image-icon"></i><small>Image</small></div>
+                  <div class="editor-block"><i class="button-icon"></i><small>Button</small></div>
+                  <div class="editor-block"><i class="split-icon"></i><small>Columns</small></div>
+                </div>
+                <div class="side-heading muted"><span>◇</span> Brand styles</div>
+                <div class="style-row"><span>Color</span><i></i><i></i><i></i></div>
+                <div class="style-row"><span>Font</span><b>Manrope</b></div>
+              </aside>
+
+              <div class="email-canvas">
+                <div class="email-paper">
+                  <div class="email-topline"><b>Arc Studio</b><span>SPRING / 26</span></div>
+                  <div class="email-art">
+                    <div class="art-sun"></div>
+                    <div class="art-card art-card-one">Aa</div>
+                    <div class="art-card art-card-two">✦</div>
+                    <div class="art-card art-card-three"></div>
+                  </div>
+                  <div class="email-content">
+                    <p class="micro-label">THE NEW COLLECTION</p>
+                    <h2>Made for ideas<br />in motion.</h2>
+                    <p>Objects for creative minds, designed to make everyday work feel less everyday.</p>
+                    <a href="#">Explore the collection <span>→</span></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card delivery-card">
+            <div class="float-icon">✓</div>
+            <div><b>Delivered</b><span>maya@arc.studio</span></div>
+            <small>now</small>
+          </div>
+          <div class="float-card team-card">
+            <div class="avatar-stack"><i>MP</i><i>JL</i><i>+3</i></div>
+            <div><b>Everyone in sync</b><span>Ready to publish</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="signal-strip" aria-label="Platform capabilities">
+        <div class="signal-track">
+          <span>Transactional</span><i>✦</i><span>Marketing</span><i>✦</i><span>Inbound</span><i>✦</i><span>Automations</span><i>✦</i>
+          <span>Transactional</span><i>✦</i><span>Marketing</span><i>✦</i><span>Inbound</span><i>✦</i><span>Automations</span><i>✦</i>
+        </div>
+      </section>
+
+      <section class="platform section-shell" id="platform">
+        <div class="section-heading reveal">
+          <div>
+            <p class="kicker">01 / One platform</p>
+            <h2>Everything email.<br /><span>Nothing in the way.</span></h2>
+          </div>
+          <p>Go from first sketch to sent, received, and measured—without stitching together five different tools.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="feature-card feature-editor reveal">
+            <div class="feature-copy">
+              <div class="feature-number">A</div>
+              <h3>A visual editor<br />with real taste.</h3>
+              <p>Reusable blocks, shared design tokens, and precise device previews keep every send beautifully on-brand.</p>
+            </div>
+            <div class="mini-editor" aria-hidden="true">
+              <div class="mini-toolbar"><i></i><i></i><i></i><span>Campaign / Welcome</span></div>
+              <div class="mini-stage">
+                <div class="mini-panel"><b>Blocks</b><span></span><span></span><span></span></div>
+                <div class="mini-email">
+                  <small>NEW THIS WEEK</small>
+                  <div class="mini-shape"><i></i></div>
+                  <b>Make room<br />for better.</b>
+                  <span></span><span></span>
+                  <button>Take a look →</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-card feature-flow reveal" data-delay="80">
+            <div class="feature-number">B</div>
+            <h3>Flows that feel<br />like building blocks.</h3>
+            <p>Turn customer events into thoughtful journeys, visually.</p>
+            <div class="flow-canvas" aria-hidden="true">
+              <div class="flow-line line-a"></div><div class="flow-line line-b"></div>
+              <div class="flow-node trigger-node"><i>⚡</i><span><small>WHEN</small><b>User signs up</b></span></div>
+              <div class="flow-add">+</div>
+              <div class="flow-node mail-node"><i>↗</i><span><small>THEN</small><b>Send welcome</b></span></div>
+              <div class="flow-node delay-node"><i>◷</i><span><small>WAIT</small><b>2 days</b></span></div>
+            </div>
+          </article>
+
+          <article class="feature-card feature-inbound reveal">
+            <div class="feature-number">C</div>
+            <h3>Inbound, outbound.<br />All accounted for.</h3>
+            <p>Give every part of your business its own address without mixing traffic.</p>
+            <div class="alias-list" aria-hidden="true">
+              <div><span class="alias-icon violet">P</span><p><b>product@updates.app</b><small>Product notifications</small></p><i>Live</i></div>
+              <div><span class="alias-icon lime">S</span><p><b>support@updates.app</b><small>Customer replies</small></p><i>Live</i></div>
+              <div><span class="alias-icon peach">G</span><p><b>growth@updates.app</b><small>Lifecycle campaigns</small></p><i>Live</i></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="developer-section" id="developers">
+        <div class="section-shell developer-inner">
+          <div class="developer-copy reveal">
+            <p class="kicker light">02 / Built for developers</p>
+            <h2>Your new favorite<br /><span>API dependency.</span></h2>
+            <p>Typed SDKs, sensible primitives, and local-to-production workflows. The power you expect, minus the vendor gymnastics.</p>
+            <ul>
+              <li><span>✓</span> One API for transactional and campaigns</li>
+              <li><span>✓</span> Type-safe contacts, events, and emails</li>
+              <li><span>✓</span> Clear delivery insights by default</li>
+            </ul>
+            <a class="button button-light" href="https://noketa.io/docs/getting-started">Explore documentation <span>↗</span></a>
+          </div>
+
+          <div class="code-card reveal" data-delay="120">
+            <div class="code-topbar">
+              <div class="code-tabs" role="tablist" aria-label="Code examples">
+                <button class="code-tab active" type="button" role="tab" aria-selected="true" data-code="send">Send email</button>
+                <button class="code-tab" type="button" role="tab" aria-selected="false" data-code="contact">Create contact</button>
+              </div>
+              <button class="copy-button" type="button" aria-label="Copy code"><span>Copy</span><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="7" y="7" width="9" height="9" rx="2"/><path d="M13 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/></svg></button>
+            </div>
+            <pre class="code-block active" data-panel="send"><code><span class="token-purple">import</span> { Noketa } <span class="token-purple">from</span> <span class="token-green">"noketa"</span>;
+
+<span class="token-purple">const</span> noketa = <span class="token-purple">new</span> <span class="token-blue">Noketa</span>(
+  process.env.<span class="token-cyan">NOKETA_API_KEY</span>
+);
+
+<span class="token-purple">await</span> noketa.emails.<span class="token-blue">send</span>({
+  from: <span class="token-green">"hello@arc.studio"</span>,
+  to: <span class="token-green">"maya@example.com"</span>,
+  subject: <span class="token-green">"Welcome to Arc"</span>,
+  html: <span class="token-green">"&lt;h1&gt;Great to have you.&lt;/h1&gt;"</span>,
+});</code></pre>
+            <pre class="code-block" data-panel="contact"><code><span class="token-purple">import</span> { Noketa } <span class="token-purple">from</span> <span class="token-green">"noketa"</span>;
+
+<span class="token-purple">const</span> noketa = <span class="token-purple">new</span> <span class="token-blue">Noketa</span>(
+  process.env.<span class="token-cyan">NOKETA_API_KEY</span>
+);
+
+<span class="token-purple">await</span> noketa.contacts.<span class="token-blue">create</span>({
+  email: <span class="token-green">"maya@example.com"</span>,
+  attributes: {
+    first_name: <span class="token-green">"Maya"</span>,
+    plan: <span class="token-green">"studio"</span>,
+  },
+});</code></pre>
+            <div class="terminal-line"><span>●</span> Request completed <b>200 OK</b><small>182ms</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workflow section-shell" id="workflow">
+        <div class="workflow-header reveal">
+          <p class="kicker">03 / Shared workflow</p>
+          <h2>One source of truth.<br /><span>Zero handoff theatre.</span></h2>
+        </div>
+        <div class="workflow-grid">
+          <div class="workflow-visual reveal">
+            <div class="comment-bubble bubble-one"><i>MP</i><p><b>Maya</b><span>Copy is ready on my side</span></p><small>10:42</small></div>
+            <div class="comment-bubble bubble-two"><i>JL</i><p><b>Jon</b><span>Mobile preview looks perfect ✦</span></p><small>10:46</small></div>
+            <div class="comment-bubble bubble-three"><i>AK</i><p><b>Ari</b><span>Shipping it now</span></p><small>10:48</small></div>
+            <div class="publish-pill"><span>✓</span> Published to production</div>
+          </div>
+          <div class="workflow-steps reveal" data-delay="100">
+            <article><span>01</span><div><h3>Design together</h3><p>Product, design, and lifecycle teams edit the same living templates.</p></div></article>
+            <article><span>02</span><div><h3>Preview with confidence</h3><p>Catch layout issues across real devices before customers do.</p></div></article>
+            <article><span>03</span><div><h3>Ship without the wait</h3><p>Publish updates without a deployment or another handoff cycle.</p></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta section-shell reveal" id="cta">
+        <div class="cta-art" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="cta-content">
+          <p>YOUR NEXT SEND STARTS HERE</p>
+          <h2>Email can feel<br /><em>this good.</em></h2>
+          <div class="cta-actions">
+            <a class="button button-light" href="https://noketa.io/">Start building free <span>↗</span></a>
+            <a href="mailto:hello@noketa.io">Talk to the team</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 7.5 16 2l11 5.5v17L16 30 5 24.5v-17Z" /><path d="m10 21 12-10M10 11l12 10" /></svg>
+        <span>Noketa</span>
+      </a>
+      <p>Beautiful email, one clean API.</p>
+      <div class="footer-links"><a href="https://noketa.io/docs/getting-started">Docs</a><a href="https://noketa.io/">Pricing</a><a href="mailto:hello@noketa.io">Contact</a></div>
+      <span>© 2026 Noketa</span>
+    </footer>
+  </body>
+</html>
